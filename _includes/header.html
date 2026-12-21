@@ -1,0 +1,12 @@
+<header class="site-header">
+  <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home">
+    {% include fossil.svg %}
+    <span class="brand-name">DATA<br>FOSSA</span>
+  </a>
+  <nav class="nav">
+    {%- assign here = page.url -%}
+    <a href="{{ '/' | relative_url }}"{% if here == '/' %} aria-current="page"{% endif %}>Posts</a>
+    <a href="{{ '/topics/' | relative_url }}"{% if here == '/topics/' %} aria-current="page"{% endif %}>Topics</a>
+    <a href="{{ '/about/' | relative_url }}"{% if here == '/about/' %} aria-current="page"{% endif %}>About</a>
+  </nav>
+</header>

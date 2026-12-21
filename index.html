@@ -1,0 +1,26 @@
+---
+layout: default
+title: Posts
+---
+<section class="hero">
+  <p class="tagline">&gt; {{ site.tagline }}<span class="cursor" aria-hidden="true"></span></p>
+</section>
+
+{%- if site.posts.size > 0 %}
+<ol class="post-list">
+  {%- for post in site.posts %}
+  <li>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+    <div>
+      <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      {%- if post.excerpt %}
+      <p class="excerpt">{{ post.excerpt | strip_html | truncate: 160 }}</p>
+      {%- endif %}
+      {% include tags.html tags=post.tags %}
+    </div>
+  </li>
+  {%- endfor %}
+</ol>
+{%- else %}
+<p class="empty">No fossils dug up yet.</p>
+{%- endif %}

@@ -1,0 +1,25 @@
+---
+layout: default
+title: Topics
+permalink: /topics/
+---
+<h1 class="page-title">Topics</h1>
+
+{%- for topic in site.topics %}
+{%- assign posts = site.tags[topic.key] %}
+<section class="topic" id="{{ topic.key }}">
+  <h2 class="tag-{{ topic.key }}">{% include tag-icon.html tag=topic.key %} {{ topic.name }}</h2>
+  {%- if posts and posts.size > 0 %}
+  <ul class="topic-list">
+    {%- for post in posts %}
+    <li>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    </li>
+    {%- endfor %}
+  </ul>
+  {%- else %}
+  <p class="empty">Still buried. Nothing here yet.</p>
+  {%- endif %}
+</section>
+{%- endfor %}

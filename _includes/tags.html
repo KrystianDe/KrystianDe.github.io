@@ -1,0 +1,9 @@
+{%- comment -%} Usage: {% include tags.html tags=post.tags %} {%- endcomment -%}
+{%- if include.tags and include.tags.size > 0 -%}
+<span class="tags">
+  {%- for t in include.tags -%}
+    {%- assign key = t | downcase -%}
+    <a class="tag tag-{{ key }}" href="{{ '/topics/' | relative_url }}#{{ key }}">{% include tag-icon.html tag=key %}{{ key }}</a>
+  {%- endfor -%}
+</span>
+{%- endif -%}

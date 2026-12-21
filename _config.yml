@@ -1,0 +1,49 @@
+title: Data Fossa
+tagline: "digging through data engineering, Salesforce & AI"
+description: "A minimalist pixel-art blog about data engineering, Salesforce and AI."
+author: Data Fossa
+lang: en
+
+# CHANGE THIS to your GitHub Pages address, e.g. https://yourname.github.io
+url: "https://USERNAME.github.io"
+baseurl: ""
+
+# Links shown in the footer (leave empty to hide)
+github_username: ""
+linkedin_username: ""
+
+permalink: /:year/:title/
+timezone: Europe/Warsaw
+
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Topics: the key is the tag used in a post's front matter
+topics:
+  - key: data
+    name: Data Engineering
+  - key: salesforce
+    name: Salesforce
+  - key: ai
+    name: AI
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - .gitignore
