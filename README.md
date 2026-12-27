@@ -30,7 +30,7 @@ Posts dated in the future are not published until that date.
 | Topics (tag key and display name) | `topics:` in `_config.yml`, plus a colour in `assets/css/main.css` and an icon in `_includes/tag-icon.html` |
 | Colours and fonts | `:root` at the top of `assets/css/main.css` |
 | About page | `about.md` |
-| Logo / favicon | `_includes/fossil.svg`, `assets/favicon.svg` |
+| Logo / favicon | `_includes/shovel.svg`, `assets/favicon.svg` |
 
 ## First deploy to GitHub Pages
 
