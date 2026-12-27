@@ -1,7 +1,7 @@
 ---
 title: "Hello, Data Fossa"
 date: 2026-12-21
-tags: [data, salesforce, ai]
+tags: [data, salesforce, ai, marketing_cloud]
 excerpt: "Why this blog exists, what will be dug up here, and a quick tour of how posts look."
 ---
 
