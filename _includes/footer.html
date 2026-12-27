@@ -1,7 +1,6 @@
 <footer class="site-footer">
   <span>&copy; {{ site.time | date: '%Y' }} {{ site.title }}</span>
   <span class="footer-links">
-    <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
     {%- if site.github_username != "" %}
     <a href="https://github.com/{{ site.github_username }}">GitHub</a>
     {%- endif -%}
