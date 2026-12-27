@@ -157,9 +157,11 @@ h4 { font-size: 0.7rem;  margin: 1.5rem 0 0.5rem; }
 .icon { width: 16px; height: 16px; flex: none; }
 .tag-data { color: var(--data); }
 .tag-salesforce { color: var(--salesforce); }
+.tag-marketing_cloud { color: var(--marketing_cloud); }
 .tag-ai { color: var(--ai); }
 .tag.tag-data:hover { background: var(--data); color: var(--bg); }
 .tag.tag-salesforce:hover { background: var(--salesforce); color: var(--bg); }
+.tag.tag-marketing_cloud:hover { background: var(--marketing_cloud); color: var(--bg); }
 .tag.tag-ai:hover { background: var(--ai); color: var(--bg); }
 
 /* ----- topics page ----- */
