@@ -84,12 +84,11 @@ h4 { font-size: 0.7rem;  margin: 1.5rem 0 0.5rem; }
   border: 0;
 }
 .brand:hover, .brand:focus-visible { background: none; color: var(--text); }
-.brand:hover .shovel { transform: rotate(-90deg); }
-.shovel {
-  width: 48px;
+.brand:hover .fossa { transform: translateX(4px); }
+.fossa {
+  width: 72px;
   height: 48px;
-  color: var(--text);
-  transition: transform 0.4s steps(4);
+  transition: transform 0.4s steps(2);
 }
 .brand-name {
   font-family: var(--font-pixel);
@@ -118,7 +117,7 @@ h4 { font-size: 0.7rem;  margin: 1.5rem 0 0.5rem; }
 @keyframes blink { 50% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
   .cursor { animation: none; }
-  .shovel { transition: none; }
+  .fossa { transition: none; }
 }
 
 /* ----- post list ----- */
@@ -287,7 +286,7 @@ div.language-json::before   { content: "json"; }
 
 /* ----- 404 ----- */
 .not-found { text-align: center; padding: 3rem 0; }
-.not-found .shovel { width: 96px; height: 96px; opacity: 0.5; }
+.not-found .fossa { width: 192px; height: 128px; opacity: 0.6; }
 .not-found h1 { font-size: 2rem; margin: 1.5rem 0 1rem; }
 
 /* ----- footer ----- */
